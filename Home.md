@@ -4,4 +4,4 @@
 | ページ | 行・式番号 | 誤 | 正 | 備考|
 | :---: | :---: | :---: | :---: | :---: |
 | 2 | -9 | 選言 | 連言 | - |
-| 100 | +3 | $\Vert A \boldtype{x} \Vert_p$ | $\Vert A \boldtype{x} \Vert_2$ | - |
+| 100 | +3 | $\Vert A \boldsymbol{x} \Vert_p$ | $\Vert A \boldsymbol{x} \Vert_2$ | - |
